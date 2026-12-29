@@ -8,7 +8,6 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
-import org.springframework.security.config.annotation.web.configurers.AuthorizeHttpRequestsConfigurer;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;
 
@@ -26,15 +25,11 @@ public class SecurityConfiguration {
         http.sessionManagement((configurer) -> {
             configurer.sessionCreationPolicy(SessionCreationPolicy.STATELESS);
         });
-        http.authorizeHttpRequests((requests) -> {
-            ((AuthorizeHttpRequestsConfigurer.AuthorizedUrl)
-                    ((AuthorizeHttpRequestsConfigurer.AuthorizedUrl)
-                            ((AuthorizeHttpRequestsConfigurer.AuthorizedUrl)
-                                            requests.requestMatchers(new String[]{"/**"})).permitAll()
-                                            .requestMatchers(new String[]{"/api/v*/**"})).permitAll()
-                            .anyRequest()).denyAll();
-        });
+        http.authorizeHttpRequests((requests) -> requests
+                .requestMatchers("/**").permitAll()
+                .requestMatchers("/api/v*/**").permitAll()
+                .anyRequest().denyAll());
 
-        return (SecurityFilterChain)http.build();
+        return http.build();
     }
 }

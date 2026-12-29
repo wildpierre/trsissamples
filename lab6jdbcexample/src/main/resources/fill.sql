@@ -1,8 +1,8 @@
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (1, 'Факультет 1');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (2, 'Факультет 2');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (3, 'Факультет 3');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (4, 'Факультет 4');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (5, 'Факультет 5');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (1, 'Р¤Р°РєСѓР»СЊС‚РµС‚ 1');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (2, 'Р¤Р°РєСѓР»СЊС‚РµС‚ 2');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (3, 'Р¤Р°РєСѓР»СЊС‚РµС‚ 3');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (4, 'Р¤Р°РєСѓР»СЊС‚РµС‚ 4');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (5, 'Р¤Р°РєСѓР»СЊС‚РµС‚ 5');
 
 insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('111',1);
 insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('112',1);
@@ -17,7 +17,7 @@ insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('421',4);
 insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('422',4);
 insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('423',4);
 
-insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Иван','Иванович','Иванов','А112/2016',1);
-insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Петр','Петрович','Петров','А113/2016',1);
-insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Сидор','Сидорович','Сидоров','А114/2016',2);
-insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Семен','Семенович','Семенов','А115/2016',2);
+insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РРІР°РЅ','РРІР°РЅРѕРІРёС‡','РРІР°РЅРѕРІ','Рђ112/2016',1);
+insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РџРµС‚СЂ','РџРµС‚СЂРѕРІРёС‡','РџРµС‚СЂРѕРІ','Рђ113/2016',1);
+insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РЎРёРґРѕСЂ','РЎРёРґРѕСЂРѕРІРёС‡','РЎРёРґРѕСЂРѕРІ','Рђ114/2016',2);
+insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РЎРµРјРµРЅ','РЎРµРјРµРЅРѕРІРёС‡','РЎРµРјРµРЅРѕРІ','Рђ115/2016',2);

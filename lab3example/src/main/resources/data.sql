@@ -1,17 +1,17 @@
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (1, 'Институт аэрокосмических приборов и систем (институт 1)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (2, 'Институт радиотехники, электроники и связи (институт 2)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (3, 'Институт инновационных технологий в электромеханике и робототехнике (институт 3)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (4, 'Институт вычислительных систем и программирования (институт 4)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (5, 'Институт информационных систем и защиты информации (институт 5)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (6, 'Гуманитарный факультет (факультет 6)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (7, 'Институт военного образования (институт 7)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (8, 'Институт технологий предпринимательства (институт 8)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (9, 'Юридический факультет (факультет 9)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (10, 'Институт непрерывного и дистанционного образования (вечернее и заочное обучение) (институт 10)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (11, 'Факультет дополнительного профессионального образования (факультет 11)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (12, 'Факультет среднего профессионального образования (факультет 12)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (13, 'Институт фундаментальной подготовки и технологических инноваций (институт ФПТИ)');
-insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (14, 'Ивангородский филиал ГУАП');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (1, 'РРЅСЃС‚РёС‚СѓС‚ Р°СЌСЂРѕРєРѕСЃРјРёС‡РµСЃРєРёС… РїСЂРёР±РѕСЂРѕРІ Рё СЃРёСЃС‚РµРј (РёРЅСЃС‚РёС‚СѓС‚ 1)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (2, 'РРЅСЃС‚РёС‚СѓС‚ СЂР°РґРёРѕС‚РµС…РЅРёРєРё, СЌР»РµРєС‚СЂРѕРЅРёРєРё Рё СЃРІСЏР·Рё (РёРЅСЃС‚РёС‚СѓС‚ 2)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (3, 'РРЅСЃС‚РёС‚СѓС‚ РёРЅРЅРѕРІР°С†РёРѕРЅРЅС‹С… С‚РµС…РЅРѕР»РѕРіРёР№ РІ СЌР»РµРєС‚СЂРѕРјРµС…Р°РЅРёРєРµ Рё СЂРѕР±РѕС‚РѕС‚РµС…РЅРёРєРµ (РёРЅСЃС‚РёС‚СѓС‚ 3)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (4, 'РРЅСЃС‚РёС‚СѓС‚ РІС‹С‡РёСЃР»РёС‚РµР»СЊРЅС‹С… СЃРёСЃС‚РµРј Рё РїСЂРѕРіСЂР°РјРјРёСЂРѕРІР°РЅРёСЏ (РёРЅСЃС‚РёС‚СѓС‚ 4)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (5, 'РРЅСЃС‚РёС‚СѓС‚ РёРЅС„РѕСЂРјР°С†РёРѕРЅРЅС‹С… СЃРёСЃС‚РµРј Рё Р·Р°С‰РёС‚С‹ РёРЅС„РѕСЂРјР°С†РёРё (РёРЅСЃС‚РёС‚СѓС‚ 5)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (6, 'Р“СѓРјР°РЅРёС‚Р°СЂРЅС‹Р№ С„Р°РєСѓР»СЊС‚РµС‚ (С„Р°РєСѓР»СЊС‚РµС‚ 6)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (7, 'РРЅСЃС‚РёС‚СѓС‚ РІРѕРµРЅРЅРѕРіРѕ РѕР±СЂР°Р·РѕРІР°РЅРёСЏ (РёРЅСЃС‚РёС‚СѓС‚ 7)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (8, 'РРЅСЃС‚РёС‚СѓС‚ С‚РµС…РЅРѕР»РѕРіРёР№ РїСЂРµРґРїСЂРёРЅРёРјР°С‚РµР»СЊСЃС‚РІР° (РёРЅСЃС‚РёС‚СѓС‚ 8)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (9, 'Р®СЂРёРґРёС‡РµСЃРєРёР№ С„Р°РєСѓР»СЊС‚РµС‚ (С„Р°РєСѓР»СЊС‚РµС‚ 9)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (10, 'РРЅСЃС‚РёС‚СѓС‚ РЅРµРїСЂРµСЂС‹РІРЅРѕРіРѕ Рё РґРёСЃС‚Р°РЅС†РёРѕРЅРЅРѕРіРѕ РѕР±СЂР°Р·РѕРІР°РЅРёСЏ (РІРµС‡РµСЂРЅРµРµ Рё Р·Р°РѕС‡РЅРѕРµ РѕР±СѓС‡РµРЅРёРµ) (РёРЅСЃС‚РёС‚СѓС‚ 10)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (11, 'Р¤Р°РєСѓР»СЊС‚РµС‚ РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅРѕРіРѕ РїСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅРѕРіРѕ РѕР±СЂР°Р·РѕРІР°РЅРёСЏ (С„Р°РєСѓР»СЊС‚РµС‚ 11)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (12, 'Р¤Р°РєСѓР»СЊС‚РµС‚ СЃСЂРµРґРЅРµРіРѕ РїСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅРѕРіРѕ РѕР±СЂР°Р·РѕРІР°РЅРёСЏ (С„Р°РєСѓР»СЊС‚РµС‚ 12)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (13, 'РРЅСЃС‚РёС‚СѓС‚ С„СѓРЅРґР°РјРµРЅС‚Р°Р»СЊРЅРѕР№ РїРѕРґРіРѕС‚РѕРІРєРё Рё С‚РµС…РЅРѕР»РѕРіРёС‡РµСЃРєРёС… РёРЅРЅРѕРІР°С†РёР№ (РёРЅСЃС‚РёС‚СѓС‚ Р¤РџРўР)');
+insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (14, 'РРІР°РЅРіРѕСЂРѕРґСЃРєРёР№ С„РёР»РёР°Р» Р“РЈРђРџ');
 
 --insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('111',1);
 --insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('112',1);
@@ -26,7 +26,7 @@ insert into SCHOOL (SCHOOL_NUMBER, SCHOOL_NAME) values (14, 'Ивангородский филиа
 --insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('422',4);
 --insert into BATCH (BATCH_NUMBER, BATCH_SCHOOL_ID) values ('423',4);
 
---insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Иван','Иванович','Иванов','А112/2016',1);
---insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Петр','Петрович','Петров','А113/2016',1);
---insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Сидор','Сидорович','Сидоров','А114/2016',2);
---insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('Семен','Семенович','Семенов','А115/2016',2);
+--insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РРІР°РЅ','РРІР°РЅРѕРІРёС‡','РРІР°РЅРѕРІ','Рђ112/2016',1);
+--insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РџРµС‚СЂ','РџРµС‚СЂРѕРІРёС‡','РџРµС‚СЂРѕРІ','Рђ113/2016',1);
+--insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РЎРёРґРѕСЂ','РЎРёРґРѕСЂРѕРІРёС‡','РЎРёРґРѕСЂРѕРІ','Рђ114/2016',2);
+--insert into STUDENT(STUD_FNAME,STUD_PNAME, STUD_LNAME,STUD_NUM_ZACH,STUD_BATCH_ID) values('РЎРµРјРµРЅ','РЎРµРјРµРЅРѕРІРёС‡','РЎРµРјРµРЅРѕРІ','Рђ115/2016',2);

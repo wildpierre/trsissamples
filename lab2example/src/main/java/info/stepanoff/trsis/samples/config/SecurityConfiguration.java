@@ -7,6 +7,7 @@ package info.stepanoff.trsis.samples.config;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
 import org.springframework.security.web.SecurityFilterChain;
 
 /**
@@ -24,7 +25,7 @@ public class SecurityConfiguration {
                 );
 
         http.exceptionHandling((exception) -> exception.accessDeniedPage("/403"));
-        http.csrf().disable();
+        http.csrf(AbstractHttpConfigurer::disable);
 
         return http.build();
     }

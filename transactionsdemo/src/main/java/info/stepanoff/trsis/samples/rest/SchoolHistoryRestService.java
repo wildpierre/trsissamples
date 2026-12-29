@@ -7,6 +7,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.stream.Collectors;
@@ -22,7 +23,7 @@ public class SchoolHistoryRestService {
     private final Long defaultLength = 10L;
 
     @RequestMapping(value = "/public/rest/history/schools/{school}", method = RequestMethod.GET)
-    public ResponseEntity<Object> browse(@PathVariable("school") Integer schoolId, long length) {
+    public ResponseEntity<Object> browse(@PathVariable("school") Integer schoolId, @RequestParam(defaultValue = "10") long length) {
         return ResponseEntity.ok(StreamSupport.stream(schoolHistoryService.listBySchoolId(schoolId).spliterator(), false).limit(length).map(x -> new SchoolHistoryDTO(x)).collect(Collectors.toList()));
     }
 

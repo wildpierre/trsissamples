@@ -5,7 +5,6 @@ spring:
       username: sa
       password: password
    jpa:
-#      database-platform: org.hibernate.dialect.H2Dialect
       generate-ddl: true
       hibernate:
          ddl-auto: create-drop
@@ -15,9 +14,6 @@ spring:
          hibernate:
             format_sql: true
             globally_quoted_identifiers: true
-   mvc:
-      pathmatch:
-         matching-strategy: ant-path-matcher
 server:
    port: 8443
    ssl:
@@ -25,4 +21,3 @@ server:
       key-store-password: mypassword
       keyStoreType: PKCS12
       keyAlias: tomcat
-

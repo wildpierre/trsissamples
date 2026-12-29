@@ -4,7 +4,7 @@
  */
 package info.stepanoff.sample.kafka;
 
-import javax.transaction.Transactional;
+import jakarta.transaction.Transactional;
 import org.apache.kafka.clients.consumer.ConsumerRecord;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.annotation.KafkaListener;
@@ -21,7 +21,7 @@ public class KafkaConsumerListeners {
     SchoolRepository schoolRepository;
 
     @Transactional
-    @KafkaListener(topics = "${kafka.topic}", groupId = "${kafka.groupid}")
+    @KafkaListener(topics = "${kafka.topic}", groupId = "${kafka.groupId}")
     public void debeziumListener1(ConsumerRecord<org.apache.avro.generic.GenericData.Record, org.apache.avro.generic.GenericData.Record> record) {
 
         if (record.value() == null) {
@@ -32,13 +32,10 @@ public class KafkaConsumerListeners {
 
         if (op.equals("d")) {
             Integer idToDelete = (Integer) record.key().get("school_id");
-            try {
-                schoolRepository.deleteById(idToDelete);
-            } catch (org.springframework.dao.EmptyResultDataAccessException e) {
-                //Команда удаления приходит из удаленного лога репликации
-                //в том числе и в ответ на ответ на удаление в локальном. 
-                //В этом случае удалить повторно запись уже нельзя
-            }
+            //Команда удаления приходит из удаленного лога репликации
+            //в том числе и в ответ на удаление в локальном.
+            //Повторное удаление отсутствующей записи в Spring Data JPA является no-op.
+            schoolRepository.deleteById(idToDelete);
             return;
         }
 

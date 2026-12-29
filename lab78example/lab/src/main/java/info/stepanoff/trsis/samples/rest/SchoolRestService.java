@@ -13,10 +13,10 @@ import org.springframework.web.bind.annotation.RestController;
 
 import info.stepanoff.trsis.samples.service.SchoolService;
 
-import io.swagger.annotations.Api;
-import io.swagger.annotations.ApiOperation;
-import io.swagger.annotations.ApiResponse;
-import io.swagger.annotations.ApiResponses;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.responses.ApiResponse;
+import io.swagger.v3.oas.annotations.responses.ApiResponses;
+import io.swagger.v3.oas.annotations.tags.Tag;
 
 import java.security.Principal;
 import lombok.extern.slf4j.Slf4j;
@@ -24,34 +24,31 @@ import lombok.extern.slf4j.Slf4j;
 @Slf4j
 @RestController
 @RequestMapping("/public/rest/schools")
-@Api(value = "SchoolsAPI", description = "API for accessing schools")
+@Tag(name = "SchoolsAPI", description = "API for accessing schools")
 public class SchoolRestService {
 
     @Autowired
     private SchoolService schoolService;
 
     @RequestMapping(value = "", method = RequestMethod.GET)
-
-    @ApiOperation(value = "View a list of all available schools", response = Iterable.class)
+    @Operation(summary = "View a list of all available schools")
     @ApiResponses(value = {
-        @ApiResponse(code = 200, message = "Successfully retrieved list"),
-        @ApiResponse(code = 401, message = "You are not authorized to view the resource"),
-        @ApiResponse(code = 403, message = "Accessing the resource you were trying to reach is forbidden"),
-        @ApiResponse(code = 404, message = "The resource you were trying to reach is not found")
-    }
-    )
+        @ApiResponse(responseCode = "200", description = "Successfully retrieved list"),
+        @ApiResponse(responseCode = "401", description = "You are not authorized to view the resource"),
+        @ApiResponse(responseCode = "403", description = "Accessing the resource you were trying to reach is forbidden"),
+        @ApiResponse(responseCode = "404", description = "The resource you were trying to reach is not found")
+    })
     public ResponseEntity<Object> browse() {
         return ResponseEntity.ok(schoolService.listAll());
     }
 
-    @ApiOperation(value = "Remove a school by ID", response = Iterable.class)
+    @Operation(summary = "Remove a school by ID")
     @ApiResponses(value = {
-        @ApiResponse(code = 200, message = "Successfully removed"),
-        @ApiResponse(code = 401, message = "You are not authorized to view the resource"),
-        @ApiResponse(code = 403, message = "Accessing the resource you were trying to reach is forbidden"),
-        @ApiResponse(code = 404, message = "The resource you were trying to reach is not found")
-    }
-    )
+        @ApiResponse(responseCode = "200", description = "Successfully removed"),
+        @ApiResponse(responseCode = "401", description = "You are not authorized to view the resource"),
+        @ApiResponse(responseCode = "403", description = "Accessing the resource you were trying to reach is forbidden"),
+        @ApiResponse(responseCode = "404", description = "The resource you were trying to reach is not found")
+    })
     @RequestMapping(value = "/{id}", method = RequestMethod.DELETE)
     public void delete(@PathVariable("id") Integer id, Principal principal) {
 
@@ -80,14 +77,13 @@ public class SchoolRestService {
         return ResponseEntity.ok(schoolService.add(number, name));
     }
 
-    @ApiOperation(value = "Find a school by number", response = Iterable.class)
+    @Operation(summary = "Find a school by number")
     @ApiResponses(value = {
-        @ApiResponse(code = 200, message = "Successfully found"),
-        @ApiResponse(code = 401, message = "You are not authorized to view the resource"),
-        @ApiResponse(code = 403, message = "Accessing the resource you were trying to reach is forbidden"),
-        @ApiResponse(code = 404, message = "The resource you were trying to reach is not found")
-    }
-    )
+        @ApiResponse(responseCode = "200", description = "Successfully found"),
+        @ApiResponse(responseCode = "401", description = "You are not authorized to view the resource"),
+        @ApiResponse(responseCode = "403", description = "Accessing the resource you were trying to reach is forbidden"),
+        @ApiResponse(responseCode = "404", description = "The resource you were trying to reach is not found")
+    })
     @RequestMapping(value = "/{number}", method = RequestMethod.GET)
     public ResponseEntity<Object> findByNumber(@PathVariable("number") Integer number) {
         return ResponseEntity.ok(schoolService.findByNumber(number));

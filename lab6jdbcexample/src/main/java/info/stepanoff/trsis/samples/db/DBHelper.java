@@ -67,6 +67,7 @@ public class DBHelper {
 
         //database init step
         try {
+            Class.forName("org.h2.Driver");
             initialConnection = DriverManager.getConnection(DATABASE_CREATE_URL);
 
             //ibatis
@@ -83,6 +84,9 @@ public class DBHelper {
         } catch (SQLException | IOException ex) {
             log.error("Critical failure - impossible to continue correctly");
             throw ex;
+        } catch (ClassNotFoundException ex) {
+            log.error("Critical failure - H2 driver not found");
+            throw new SQLException("H2 driver not found", ex);
         }
 
         //Init cache loader. Code is used to create new connections and statements

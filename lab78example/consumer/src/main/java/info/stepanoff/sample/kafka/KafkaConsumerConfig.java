@@ -29,7 +29,7 @@ public class KafkaConsumerConfig {
     private String bootstrapAddress;
 
     @Value(value = "${kafka.groupId}")
-    private Integer groupId;
+    private String groupId;
 
     @Bean
     public ConsumerFactory<org.apache.avro.generic.GenericData.Record, org.apache.avro.generic.GenericData.Record> consumerFactory() {

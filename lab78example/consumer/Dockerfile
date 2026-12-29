@@ -1,5 +1,5 @@
 # Dockerfile
-FROM openjdk:17
+FROM eclipse-temurin:25-jdk
 
 RUN mkdir -p /usr/src/myapp
 COPY target/spring-boot-kafka-simple-listener-1.0.jar /usr/src/myapp

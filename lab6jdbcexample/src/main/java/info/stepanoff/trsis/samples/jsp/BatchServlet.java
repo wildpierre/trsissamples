@@ -7,14 +7,14 @@ package info.stepanoff.trsis.samples.jsp;
 
 import info.stepanoff.trsis.samples.db.DBHelper;
 import info.stepanoff.trsis.samples.db.model.Batch;
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.sql.SQLException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-public class BatchServlet extends javax.servlet.http.HttpServlet {
+public class BatchServlet extends jakarta.servlet.http.HttpServlet {
 
     private static final long serialVersionUID = 1L;
 

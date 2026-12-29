@@ -13,8 +13,8 @@ import org.springframework.web.bind.annotation.RestController;
 
 import info.stepanoff.trsis.samples.service.SchoolService;
 
-import io.swagger.annotations.Api;
 import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 
 import java.security.Principal;
 import java.util.List;
@@ -25,7 +25,7 @@ import lombok.extern.slf4j.Slf4j;
 @RestController
 @RequestMapping("/public/rest/schools")
 @RequiredArgsConstructor
-@Api(value = "SchoolsAPI", description = "API for accessing schools")
+@Tag(name = "SchoolsAPI", description = "API for accessing schools")
 public class SchoolRestController {
 
     private final SchoolService schoolService;
